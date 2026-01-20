@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youth Rise - Empowering Young Minds</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="container navbar-container">
+            <div class="logo">
+                <i class="fas fa-diamond"></i>
+                <span>Youth<br>Rise</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#mission">Mission</a>
+                <a href="#dos-donts">Do's & Don'ts</a>
+                <a href="#entrepreneurs">Entrepreneurs</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contacts">Contacts</a>
+                <button class="music-toggle" title="Toggle Music"><i class="fas fa-music"></i></button>
+                <button class="theme-toggle" title="Toggle Theme"><i class="fas fa-moon"></i></button>
+            </nav>
+            <button class="login-btn" onclick="openLoginModal()" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Log In</button>
+        </div>
+    </header>
+
+    <!-- Hero Section with 3D NFT Card Layout -->
+    <section id="home" class="hero hero-nft">
+        <div class="hero-nft-background"></div>
+        <div class="container hero-container-nft">
+            <!-- Left Column: Text Content -->
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-sparkles"></i>
+                    <span>Empowering Young Minds</span>
+                </div>
+                <h1>Dream it.<br>Build it.<br><span class="gradient-text">Become it.</span></h1>
+                <p>Your journey as a young entrepreneur starts here. Learn from the best, grow your skills, and transform your ideas into reality.</p>
+                <div class="hero-social">
+                    <div class="user-avatars">
+                        <img src="https://www.newsunzip.com/wp-content/uploads/2023/12/Josh-Mojica.jpg" alt="Josh Mojica">
+                        <img src="http://philnews.ph/wp-content/uploads/2024/05/Vice-Ganda-6.jpg" alt="Vice Ganda">
+                        <img src="https://www.megabites.com.ph/wp-content/uploads/2020/10/Ever-Bilena_Social-media-superstar-Viy-Cortez-is-the-newest-ambassador-of-Ever-Bilena_photo.jpg" alt="Viy Cortez">
+                        <img src="https://viva.com.ph/storage/artist/39/39_5da016a173293.jpg" alt="Geo">
+                        <img src="https://od2-image-api.abs-cbn.com/prod/20241025211016/3aa94248a5d26fef4c21247beeeaa34a6511b9d1fa73e6ec75dd1a232c21cec6.jpg" alt="Rosmar Tan">
+                    </div>
+                    <span>+32K Inspired Youth</span>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary"><i class="fas fa-play"></i> Learn More</button>
+                    <button class="btn btn-secondary">Learn More</button>
+                </div>
+            </div>
+
+            <!-- Right Column: 3D NFT Stage -->
+            <div class="nft-stage-wrap">
+                <button class="nft-control nft-prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+                <div class="nft-stage">
+                <div class="nft-card left-2">
+                    <div class="nft-card-inner">
+                        <img src="https://www.newsunzip.com/wp-content/uploads/2023/12/Josh-Mojica.jpg" alt="Joshua">
+                    </div>
+                </div>
+                <div class="nft-card left-1">
+                    <div class="nft-card-inner">
+                        <img src="http://philnews.ph/wp-content/uploads/2024/05/Vice-Ganda-6.jpg" alt="Vice Ganda">
+                    </div>
+                </div>
+                <div class="nft-card center">
+                    <div class="nft-card-inner">
+                        <img src="https://www.megabites.com.ph/wp-content/uploads/2020/10/Ever-Bilena_Social-media-superstar-Viy-Cortez-is-the-newest-ambassador-of-Ever-Bilena_photo.jpg" alt="Viy Cortez">
+                    </div>
+                </div>
+                <div class="nft-card right-1">
+                    <div class="nft-card-inner">
+                        <img src="https://viva.com.ph/storage/artist/39/39_5da016a173293.jpg" alt="Geo Ong">
+                    </div>
+                </div>
+                <div class="nft-card right-2">
+                    <div class="nft-card-inner">
+                        <img src="https://od2-image-api.abs-cbn.com/prod/20241025211016/3aa94248a5d26fef4c21247beeeaa34a6511b9d1fa73e6ec75dd1a232c21cec6.jpg" alt="Rosmar Tan">
+                    </div>
+                </div>
+                </div>
+                <button class="nft-control nft-next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- What's Our Website About -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>What's Our <span class="highlight">Website</span> <span class="gradient-text">About</span></h2>
+                <p>Youth Rise is a platform dedicated to inspiring and empowering the next generation of Filipino entrepreneurs through real stories, valuable insights, and a supportive community.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-bullseye"></i></div>
+                    <h3>Focused Learning</h3>
+                    <p>Curated content specifically designed for young entrepreneurs and aspiring business leaders.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-lightbulb"></i></div>
+                    <h3>Real Stories</h3>
+                    <p>Learn from genuine success stories of Filipino entrepreneurs who started from scratch.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-rocket"></i></div>
+                    <h3>Growth Mindset</h3>
+                    <p>Develop the skills and mindset needed to turn your ideas into successful ventures.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Community Driven</h3>
+                    <p>Join a community of like-minded individuals who support and inspire each other.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="statistics">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>5</h3>
+                    <p>Featured Entrepreneurs</p>
+                </div>
+                <div class="stat-card">
+                    <h3>100+</h3>
+                    <p>Success Stories</p>
+                </div>
+                <div class="stat-card">
+                    <h3>32K+</h3>
+                    <p>Inspired Youth</p>
+                </div>
+                <div class="stat-card">
+                    <h3>50+</h3>
+                    <p>Business Tips</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section id="mission" class="mission-vision">
+        <div class="container">
+            <h2>Our <span class="highlight">Mission</span> <span class="gradient-text">&</span> <span class="gradient-text">Vision</span></h2>
+            <div class="mission-vision-grid">
+                <div class="mv-card">
+                    <div class="mv-icon"><i class="fas fa-bullseye"></i></div>
+                    <h3>Our Mission</h3>
+                    <p>To inspire, educate, and empower Filipino youth to pursue their entrepreneurial dreams by showcasing real success stories, providing valuable business insights, and building a supportive community that nurtures innovation and creativity.</p>
+                    <ul>
+                        <li><i class="fas fa-circle"></i> Share authentic entrepreneur stories</li>
+                        <li><i class="fas fa-circle"></i> Provide actionable business knowledge</li>
+                        <li><i class="fas fa-circle"></i> Foster a growth-oriented mindset</li>
+                        <li><i class="fas fa-circle"></i> Build lasting connections</li>
+                    </ul>
+                </div>
+                <div class="mv-card">
+                    <div class="mv-icon"><i class="fas fa-eye"></i></div>
+                    <h3>Our Vision</h3>
+                    <p>To become the leading platform for youth entrepreneurship in the Philippines, where every young dreamer can find the inspiration, knowledge, and community support they need to transform their ideas into successful ventures that positively impact society.</p>
+                    <ul>
+                        <li><i class="fas fa-circle"></i> A generation of empowered young entrepreneurs</li>
+                        <li><i class="fas fa-circle"></i> Innovative solutions to local challenges</li>
+                        <li><i class="fas fa-circle"></i> Thriving business ecosystem</li>
+                        <li><i class="fas fa-circle"></i> Global Filipino entrepreneurial presence</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Do's and Don'ts -->
+    <section id="dos-donts" class="dos-donts">
+        <div class="container">
+            <div class="section-header">
+                <h2><span class="highlight">Do's</span> and <span class="gradient-text">Don'ts</span></h2>
+                <p>Essential guidelines for aspiring entrepreneurs on their journey to success</p>
+            </div>
+            <div class="dos-donts-grid">
+                <div class="dos-card">
+                    <div class="card-header">
+                        <i class="fas fa-check"></i>
+                        <h3>Do's</h3>
+                    </div>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Start with a clear vision and purpose</li>
+                        <li><i class="fas fa-check-circle"></i> Learn from failures and keep improving</li>
+                        <li><i class="fas fa-check-circle"></i> Build genuine relationships and network</li>
+                        <li><i class="fas fa-check-circle"></i> Stay curious and keep learning</li>
+                        <li><i class="fas fa-check-circle"></i> Be patient - success takes time</li>
+                        <li><i class="fas fa-check-circle"></i> Give back to your community</li>
+                        <li><i class="fas fa-check-circle"></i> Stay authentic to your values</li>
+                        <li><i class="fas fa-check-circle"></i> Embrace technology and innovation</li>
+                    </ul>
+                </div>
+                <div class="donts-card">
+                    <div class="card-header">
+                        <i class="fas fa-times"></i>
+                        <h3>Don'ts</h3>
+                    </div>
+                    <ul>
+                        <li><i class="fas fa-times-circle"></i> Don't compare yourself to others</li>
+                        <li><i class="fas fa-times-circle"></i> Don't give up after the first failure</li>
+                        <li><i class="fas fa-times-circle"></i> Don't ignore customer feedback</li>
+                        <li><i class="fas fa-times-circle"></i> Don't neglect your mental health</li>
+                        <li><i class="fas fa-times-circle"></i> Don't be afraid to ask for help</li>
+                        <li><i class="fas fa-times-circle"></i> Don't skip the planning phase</li>
+                        <li><i class="fas fa-times-circle"></i> Don't undervalue your work</li>
+                        <li><i class="fas fa-times-circle"></i> Don't forget your roots and values</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Entrepreneurs Section -->
+    <section id="entrepreneurs" class="entrepreneurs">
+        <div class="container">
+            <div class="section-header">
+                <h2>Meet Our <span class="gradient-text">Entrepreneurs</span></h2>
+                <p>Discover the inspiring stories of Filipino entrepreneurs who turned their dreams into reality</p>
+            </div>
+            <div class="filter-buttons">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Tech</button>
+                <button class="filter-btn">Entertainment</button>
+                <button class="filter-btn">Content</button>
+                <button class="filter-btn">Music</button>
+                <button class="filter-btn">Beauty</button>
+            </div>
+            <div class="entrepreneurs-grid">
+                <div class="entrepreneur-card" onclick="openStoryModal('joshua')">
+                    <!-- PLACE IMAGE: Put Joshua Mojica's photo at: images/joshua.jpg (350x400px recommended) -->
+                    <img src="https://www.newsunzip.com/wp-content/uploads/2023/12/Josh-Mojica.jpg" alt="Joshua Mojica">
+                    <div class="card-footer">
+                        <h4>Joshua Mojica</h4>
+                        <p>Diploma o Diskarte?<br><span style="font-size: 0.85rem; color: var(--primary-color);">Turning Hustle Into Power</span></p>
+                        <a href="javascript:void(0)" onclick="openStoryModal('joshua'); return false;" class="read-story">View Story <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="featured-badge">Featured</div>
+                </div>
+
+                <div class="entrepreneur-card" onclick="openStoryModal('rosmar')">
+                    <!-- PLACE IMAGE: Put Rosmar Tan's photo at: images/rosmar.jpg (350x400px recommended) -->
+                    <img src="https://od2-image-api.abs-cbn.com/prod/20241025211016/3aa94248a5d26fef4c21247beeeaa34a6511b9d1fa73e6ec75dd1a232c21cec6.jpg" alt="Rosmar Tan">
+                    <div class="card-footer">
+                        <h4>Rosmar Tan</h4>
+                        <p>Beauty & Business<br><span style="font-size: 0.85rem; color: var(--primary-color);">Against All Odds</span></p>
+                        <a href="javascript:void(0)" onclick="openStoryModal('rosmar'); return false;" class="read-story">View Story <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="featured-badge">Featured</div>
+                </div>
+
+                <div class="entrepreneur-card" onclick="openStoryModal('geoong')">
+                    <!-- PLACE IMAGE: Put Geo Ong's photo at: images/geoong.jpg (350x400px recommended) -->
+                    <img src="https://viva.com.ph/storage/artist/39/39_5da016a173293.jpg" alt="Geo Ong">
+                    <div class="card-footer">
+                        <h4>Don Angelo Ong (Geo Ong)</h4>
+                        <p>Music & Branding<br><span style="font-size: 0.85rem; color: var(--primary-color);">Turning Passion Into Purpose</span></p>
+                        <a href="javascript:void(0)" onclick="openStoryModal('geoong'); return false;" class="read-story">View Story <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="featured-badge">Featured</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Growth Analytics -->
+    <section class="analytics">
+        <div class="container">
+            <div class="section-header">
+                <h2>Growth <span class="gradient-text">Analytics</span></h2>
+                <p>Track the progress and impact of our young entrepreneurs community</p>
+            </div>
+            <div class="charts-grid">
+                <div class="chart-card">
+                    <h3>Community Growth</h3>
+                    <div class="chart-placeholder">
+                        <svg viewBox="0 0 400 250">
+                            <defs>
+                                <linearGradient id="chartGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:0.2" />
+                                </linearGradient>
+                            </defs>
+                            <path d="M 50 200 L 100 180 L 150 150 L 200 120 L 250 100 L 300 70 L 350 40" stroke="#00d4ff" stroke-width="3" fill="none"/>
+                            <polygon points="50,200 100,180 150,150 200,120 250,100 300,70 350,40 350,250 50,250" fill="url(#chartGradient)"/>
+                        </svg>
+                    </div>
+                    <div class="chart-labels">
+                        <span>Jan</span> <span>Feb</span> <span>Mar</span> <span>Apr</span> <span>May</span> <span>Jun</span> <span>Jul</span> <span>Aug</span>
+                    </div>
+                </div>
+                <div class="chart-card">
+                    <h3>Top Skills Developed</h3>
+                    <div class="skills-list">
+                        <div class="skill-bar">
+                            <label>Leadership</label>
+                            <div class="bar" style="width: 95%; background: linear-gradient(90deg, #a855f7, #00d4ff);"></div>
+                        </div>
+                        <div class="skill-bar">
+                            <label>Innovation</label>
+                            <div class="bar" style="width: 85%; background: linear-gradient(90deg, #a855f7, #00d4ff);"></div>
+                        </div>
+                        <div class="skill-bar">
+                            <label>Marketing</label>
+                            <div class="bar" style="width: 75%; background: linear-gradient(90deg, #a855f7, #00d4ff);"></div>
+                        </div>
+                        <div class="skill-bar">
+                            <label>Finance</label>
+                            <div class="bar" style="width: 70%; background: linear-gradient(90deg, #a855f7, #00d4ff);"></div>
+                        </div>
+                        <div class="skill-bar">
+                            <label>Networking</label>
+                            <div class="bar" style="width: 80%; background: linear-gradient(90deg, #a855f7, #00d4ff);"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <h4>Active Users</h4>
+                    <div class="metric-value">32K+</div>
+                    <span class="metric-change">+12%</span>
+                </div>
+                <div class="metric-card">
+                    <h4>Success Rate</h4>
+                    <div class="metric-value">87%</div>
+                    <span class="metric-change">+5%</span>
+                </div>
+                <div class="metric-card">
+                    <h4>Mentors</h4>
+                    <div class="metric-value">150+</div>
+                    <span class="metric-change">+8</span>
+                </div>
+                <div class="metric-card">
+                    <h4>Projects</h4>
+                    <div class="metric-value">500+</div>
+                    <span class="metric-change">+24</span>
+                </div>
+            </div>
+            <div class="progress-card">
+                <h3>Project Progress</h3>
+                <div class="donut-chart">
+                    <svg viewBox="0 0 200 200">
+                        <circle cx="100" cy="100" r="80" fill="none" stroke="#00d4ff" stroke-width="30" stroke-dasharray="150 376.99" transform="rotate(-90 100 100)"/>
+                        <circle cx="100" cy="100" r="80" fill="none" stroke="#a855f7" stroke-width="30" stroke-dasharray="100 376.99" stroke-dashoffset="-150" transform="rotate(-90 100 100)"/>
+                        <circle cx="100" cy="100" r="80" fill="none" stroke="#ec4899" stroke-width="30" stroke-dasharray="127 376.99" stroke-dashoffset="-250" transform="rotate(-90 100 100)"/>
+                        <circle cx="100" cy="100" r="50" fill="#1a1a2e"/>
+                    </svg>
+                </div>
+                <div class="legend">
+                    <span><i class="fas fa-circle" style="color: #00d4ff;"></i> Completed</span>
+                    <span><i class="fas fa-circle" style="color: #a855f7;"></i> In Progress</span>
+                    <span><i class="fas fa-circle" style="color: #ec4899;"></i> Planned</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our <span class="highlight">Gallery</span></h2>
+                <p>Moments captured from our events, workshops, and entrepreneurial journeys</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://www.newsunzip.com/wp-content/uploads/2023/12/Josh-Mojica.jpg" alt="Joshua Mojica">
+                </div>
+                <div class="gallery-item">
+                    <img src="http://philnews.ph/wp-content/uploads/2024/05/Vice-Ganda-6.jpg" alt="Vice Ganda">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://www.megabites.com.ph/wp-content/uploads/2020/10/Ever-Bilena_Social-media-superstar-Viy-Cortez-is-the-newest-ambassador-of-Ever-Bilena_photo.jpg" alt="Viy Cortez">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://viva.com.ph/storage/artist/39/39_5da016a173293.jpg" alt="Geo Ong">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://od2-image-api.abs-cbn.com/prod/20241025211016/3aa94248a5d26fef4c21247beeeaa34a6511b9d1fa73e6ec75dd1a232c21cec6.jpg" alt="Rosmar Tan">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Section -->
+    <section class="mobile-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Open on <span class="gradient-text">Mobile</span></h2>
+                <p>Scan the QR code to access this website on your mobile device</p>
+            </div>
+            <div class="qr-container">
+                <div class="qr-box">
+                    <!-- QR Code generated dynamically pointing to your website -->
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=http://192.168.1.36:8000" alt="QR Code" class="qr-code">
+                    <p>SCAN ME</p>
+                </div>
+                <p class="mobile-text">Scan to open on mobile</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section id="contacts" class="contacts">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get in <span class="gradient-text">Touch</span></h2>
+                <p>Have questions or want to collaborate? We'd love to hear from you!</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p><br>derwinjozef@gmail.com</p>
+                              <br>Chassitydetorres@gmail.com</div></div>
+                            </div><br>
+                            </p>
+
+
+                
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                           <h1><p>0920 500 60 12</p></h1> 
+
+                            
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>A.Bonifacio Street<br>Bucal,Batangas City,<br>Philippines 1670</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <h4>Follow Us</h4>
+                        <div class="socials">
+                            <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <h3>Send a Message</h3>
+                    <div class="form-row">
+                        <input type="text" placeholder="First Name" required>
+                        <input type="text" placeholder="Last Name" required>
+                    </div>
+                    <input type="email" placeholder="Email" required>
+                    <input type="text" placeholder="Subject" required>
+                    <textarea placeholder="Tell us more about your inquiry..." rows="6"></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+
+    <!-- Story Modals -->
+    <div id="storyModal" class="story-modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeStoryModal()"><i class="fas fa-times"></i></button>
+            
+            <!-- Joshua Story -->
+            <div id="joshua-story" class="story-view">
+                <div class="detail-header">
+                    <img src="https://www.newsunzip.com/wp-content/uploads/2023/12/Josh-Mojica.jpg" alt="Joshua Mojica" class="profile-img">
+                    <div class="detail-info">
+                        <h1>Joshua Mojica</h1>
+                        <div class="tagline">Diploma o Diskarte? Turning Hustle Into Power</div>
+                        <div class="age">Age: 21</div>
+                        <div class="quote-box">
+                            <i class="fas fa-quote-left"></i>
+                            <p>"Success is not defined by formal education alone. It's defined by resilience, execution, and the hustle to create your own opportunities."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="story-content">
+                    <h2>His Journey</h2>
+                    <p>Joshua Mojica proves that success is not defined by formal education alone. By choosing diskarte, resilience, and execution, he built opportunities from the ground up. His journey inspires young Filipinos to trust their skills, stay disciplined, and create their own path even without a traditional diploma.</p>
+
+                    <h3>The Challenge</h3>
+                    <p>Growing up, Joshua faced the pressure of a society that heavily valued formal education. Many questioned his decision to pursue an alternative path, suggesting that without a diploma, his future would be limited. But Joshua saw opportunity where others saw obstacles.</p>
+
+                    <h3>The Turning Point</h3>
+                    <p>Instead of waiting for the perfect degree or credentials, Joshua decided to take action. He invested time in developing practical skills, understanding market needs, and building a personal brand. He learned by doing, failed fast, and adapted quickly—the essence of true diskarte.</p>
+
+                    <h3>Building From Ground Up</h3>
+                    <p>Through determination and smart work, Joshua created multiple income streams and built a reputation for reliability and quality output. He proved that discipline, consistency, and willingness to learn matter more than a piece of paper.</p>
+
+                    <h3>Key Lessons</h3>
+                    <ul class="lessons-list">
+                        <li><i class="fas fa-check-circle"></i> Trust your hustle and work ethic over credentials</li>
+                        <li><i class="fas fa-check-circle"></i> Learn continuously from real-world experience</li>
+                        <li><i class="fas fa-check-circle"></i> Build your personal brand and reputation</li>
+                        <li><i class="fas fa-check-circle"></i> Adapt quickly and fail forward</li>
+                        <li><i class="fas fa-check-circle"></i> Discipline and consistency beat everything</li>
+                    </ul>
+
+                    <h3>Message to Young Entrepreneurs</h3>
+                    <p>Joshua's story sends a clear message your circumstances don't define your future. Whether you choose formal education or the path of diskarte, what matters is your commitment to excellence and your willingness to take action. The world rewards those who hustle, learn, and execute—not those who wait for the perfect conditions.</p>
+                </div>
+            </div>
+
+            <!-- Rosmar Story -->
+            <div id="rosmar-story" class="story-view">
+                <div class="detail-header">
+                    <img src="https://od2-image-api.abs-cbn.com/prod/20241025211016/3aa94248a5d26fef4c21247beeeaa34a6511b9d1fa73e6ec75dd1a232c21cec6.jpg" alt="Rosmar Tan" class="profile-img">
+                    <div class="detail-info">
+                        <h1>Rosmar Tan</h1>
+                        <div class="tagline">Against All Odds</div>
+                        <div class="age">Age: 32</div>
+                        <div class="quote-box">
+                            <i class="fas fa-quote-left"></i>
+                            <p>"Hate and criticism are just noise. Real success comes from staying focused on your vision and transforming negativity into fuel for excellence."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="story-content">
+                    <h2>Her Journey</h2>
+                    <p>Rosmar Tan's journey is a story of perseverance in the face of constant criticism and doubt. Despite receiving continuous hate and negative judgment, she stayed focused on her vision and transformed challenges into motivation. Her success in the beauty industry shows that confidence, consistency, and inner strength can overcome negativity and turn obstacles into stepping stones.</p>
+
+                    <h3>The Struggle</h3>
+                    <p>Rosmar's path to success in the beauty industry wasn't smooth. From the very beginning, she faced criticism—people doubted her abilities, questioned her methods, and constantly reminded her of her shortcomings. Social media became a space filled with harsh comments and negative judgment that could have easily broken her spirit.</p>
+
+                    <h3>Finding Inner Strength</h3>
+                    <p>But Rosmar chose differently. Instead of letting the negativity define her, she used it as motivation. She understood that criticism from others often reflected their own insecurities and limitations, not her worth or potential. This mindset shift became her greatest power.</p>
+
+                    <h3>Building Confidence & Consistency</h3>
+                    <p>Rosmar invested in her craft, studied relentlessly, and built a personal brand based on authenticity and quality. She remained consistent even when results were slow, and she showed up for her community with transparency and excellence. Over time, the noise faded, and her success became undeniable.</p>
+
+                    <h3>Key Lessons</h3>
+                    <ul class="lessons-list">
+                        <li><i class="fas fa-check-circle"></i> Hate and criticism reflect others, not you</li>
+                        <li><i class="fas fa-check-circle"></i> Inner confidence is your greatest asset</li>
+                        <li><i class="fas fa-check-circle"></i> Consistency beats talent when talent isn't consistent</li>
+                        <li><i class="fas fa-check-circle"></i> Use negativity as fuel, not poison</li>
+                        <li><i class="fas fa-check-circle"></i> Your vision matters more than others' opinions</li>
+                    </ul>
+
+                    <h3>Message to Young Entrepreneurs</h3>
+                    <p>Rosmar's story is a powerful reminder that success is not about winning approval from everyone—it's about staying true to yourself and your vision despite the noise. The beauty industry, like any field, has its critics. But those who succeed are those who believe in themselves, show up consistently, and let their work speak louder than any negative comment.</p>
+                </div>
+            </div>
+
+            <!-- Geo Ong Story -->
+            <div id="geoong-story" class="story-view">
+                <div class="detail-header">
+                    <img src="https://viva.com.ph/storage/artist/39/39_5da016a173293.jpg" alt="Geo Ong" class="profile-img">
+                    <div class="detail-info">
+                        <h1>Don Angelo Ong (Geo Ong)</h1>
+                        <div class="tagline">Turning Passion Into Purpose</div>
+                        <div class="age">Age: 28</div>
+                        <div class="quote-box">
+                            <i class="fas fa-quote-left"></i>
+                            <p>"Passion is the spark, but purpose is the fuel that keeps the fire burning. Use your talents to build something meaningful, not just famous."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="story-content">
+                    <h2>His Journey</h2>
+                    <p>Geo Ong bridges creativity and entrepreneurship through music and branding. By using his talent and influence with intention, he built a career that goes beyond entertainment. His story encourages young entrepreneurs to use their passions not just for fame, but to build meaningful and sustainable ventures.</p>
+
+                    <h3>From Passion to Purpose</h3>
+                    <p>Geo Ong started with a passion for music and entertainment. Like many young creatives, he could have chased viral moments and fleeting fame. But he chose a different path—one where passion becomes purpose, and entertainment becomes entrepreneurship.</p>
+
+                    <h3>Building Intentional Influence</h3>
+                    <p>Rather than simply using his platform for entertainment, Geo integrated music and branding to create strategic value. He understood that influence without intention is just noise. He built partnerships, created authentic experiences, and used his craft to solve problems and create opportunities for others.</p>
+
+                    <h3>The Intersection of Art & Business</h3>
+                    <p>Geo's greatest achievement is proving that artists can be entrepreneurs. By bridging creativity with business acumen, he showed that you don't have to choose between doing what you love and building a sustainable career. You can do both—if you approach it with purpose.</p>
+
+                    <h3>Key Lessons</h3>
+                    <ul class="lessons-list">
+                        <li><i class="fas fa-check-circle"></i> Passion without purpose is just entertainment</li>
+                        <li><i class="fas fa-check-circle"></i> Use your platform to create real value</li>
+                        <li><i class="fas fa-check-circle"></i> Build strategic partnerships, not just collaborations</li>
+                        <li><i class="fas fa-check-circle"></i> Merge creativity with business thinking</li>
+                        <li><i class="fas fa-check-circle"></i> Sustainable success requires intentional planning</li>
+                    </ul>
+
+                    <h3>Message to Young Entrepreneurs</h3>
+                    <p>Geo's story is a masterclass for anyone with a passion for creative fields. Don't let your talent be wasted on short-term fame. Instead, channel it into building something meaningful. The world doesn't need more entertainers chasing views—it needs creators who use their gifts intentionally to build businesses, inspire others, and create lasting impact.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login/Signup Modal -->
+    <div id="loginModal" class="login-modal">
+        <div class="login-modal-content">
+            <button class="login-modal-close" onclick="closeLoginModal()"><i class="fas fa-times"></i></button>
+            
+            <div class="login-container">
+                <div class="login-tabs">
+                    <button class="login-tab-btn active" onclick="switchTab('login')">Log In</button>
+                    <button class="login-tab-btn" onclick="switchTab('signup')">Sign Up</button>
+                </div>
+
+                <!-- Login Form -->
+                <div id="login-tab" class="login-tab-content active">
+                    <h2>Welcome Back</h2>
+                    <form onsubmit="handleLogin(event)">
+                        <div class="form-group">
+                            <label for="login-email">Email Address</label>
+                            <input type="email" id="login-email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="login-password">Password</label>
+                            <input type="password" id="login-password" placeholder="Enter your password" required>
+                        </div>
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="remember-me">
+                            <label for="remember-me">Remember me</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Log In</button>
+                    </form>
+                    <p class="form-footer">Forgot password? <a href="#" onclick="alert('Password reset feature coming soon!');">Reset here</a></p>
+                </div>
+
+                <!-- Signup Form -->
+                <div id="signup-tab" class="login-tab-content">
+                    <h2>Create Your Account</h2>
+                    <form onsubmit="handleSignup(event)">
+                        <div class="form-group">
+                            <label for="signup-name">Full Name</label>
+                            <input type="text" id="signup-name" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-email">Email Address</label>
+                            <input type="email" id="signup-email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-password">Password</label>
+                            <input type="password" id="signup-password" placeholder="Create a password" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-confirm">Confirm Password</label>
+                            <input type="password" id="signup-confirm" placeholder="Confirm your password" required>
+                        </div>
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="agree-terms" required>
+                            <label for="agree-terms">I agree to the Terms & Conditions</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Create Account</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
